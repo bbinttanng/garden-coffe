@@ -3,7 +3,7 @@ import React, { useState } from 'react';
 import { useModals } from '../context/ModalContext';
 import { SANCTUARIES } from '../data/stores';
 
-export const LokasiPage = () => {
+export const LokasiPage = ({ setActivePage }) => {
   const { openReservationModal, showToast } = useModals();
 
   const [searchQuery, setSearchQuery] = useState('');
@@ -211,7 +211,11 @@ export const LokasiPage = () => {
                             type="button"
                             onClick={(e) => {
                               e.stopPropagation();
-                              openReservationModal(store.name);
+                              if (setActivePage) {
+                                setActivePage('app');
+                              } else {
+                                window.location.hash = 'app';
+                              }
                             }}
                             className="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-lg bg-secondary-container hover:bg-secondary-fixed text-on-secondary-container font-label-md text-label-md transition-all cursor-pointer"
                           >
@@ -300,35 +304,41 @@ export const LokasiPage = () => {
               <div className="lg:col-span-7 p-8 md:p-14 z-10">
                 <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary-container text-on-primary-container font-label-sm text-label-sm mb-6">
                   <Icon name="celebration" className="w-4 h-4" />
-                  <span>Intimate Celebrations &amp; Work Retreats</span>
+                  <span>Ciptakan Cerita Indah bersama Kami</span>
                 </div>
                 <h2 className="font-headline-lg text-headline-lg text-on-primary font-serif tracking-tight mb-4">
-                  Host Your Intimate Gathering at Our Glasshouse
+                  Rayakan Kebersamaan Hangat dalam Nuansa Alami
                 </h2>
                 <p className="font-body-lg text-body-lg text-on-primary-container max-w-xl mb-8 leading-relaxed">
-                  Dari pesta pernikahan berkonsep botanical intimate, bridal brunch, hingga offsite kreatif kantor dan lokakarya kopi private, rumah kaca kami menyajikan suasana suaka hidup yang tak terlupakan.
+                  Wujudkan acara impian Anda, mulai dari momen lamaran yang hangat, pernikahan, hingga merayakan ulang tahun dan perayaan berharga lainnya. Dikelilingi keasrian alam ciptakan kebersamaan yang berkesan dalam balutan ketenangan yang sempurna.
                 </p>
                 <div className="grid grid-cols-3 gap-6 mb-8 text-on-primary">
                   <div>
                     <div className="font-headline-sm text-headline-sm font-serif mb-1">15 - 120</div>
-                    <div className="font-label-sm text-label-sm text-on-primary-container">Guest Capacity</div>
+                    <div className="font-label-sm text-label-sm text-on-primary-container">Kapasitas Tamu</div>
                   </div>
                   <div>
-                    <div className="font-headline-sm text-headline-sm font-serif mb-1">Farm-to-Table</div>
-                    <div className="font-label-sm text-label-sm text-on-primary-container">Bespoke Catering</div>
+                    <div className="font-headline-sm text-headline-sm font-serif mb-1">Menu Paket</div>
+                    <div className="font-label-sm text-label-sm text-on-primary-container">Katering Ekslusif</div>
                   </div>
                   <div>
-                    <div className="font-headline-sm text-headline-sm font-serif mb-1">Full AV &amp; Acoustic</div>
-                    <div className="font-label-sm text-label-sm text-on-primary-container">Private Audio Suite</div>
+                    <div className="font-headline-sm text-headline-sm font-serif mb-1">Privasi Terjaga</div>
+                    <div className="font-label-sm text-label-sm text-on-primary-container">Ekslusif Room</div>
                   </div>
                 </div>
                 <div className="flex flex-wrap items-center gap-4">
                   <button
                     type="button"
-                    onClick={() => openReservationModal('Private Event Gathering')}
+                    onClick={() => {
+                      if (setActivePage) {
+                        setActivePage('app');
+                      } else {
+                        window.location.hash = 'app';
+                      }
+                    }}
                     className="inline-flex items-center gap-2 px-6 py-3.5 rounded-lg bg-surface text-primary hover:bg-surface-container font-label-lg text-label-lg shadow-sm transition-all cursor-pointer font-bold"
                   >
-                    <span>Inquire Private Space</span>
+                    <span>Reservasi</span>
                     <Icon name="arrow_forward" className="w-5 h-5" />
                   </button>
                   <a
@@ -338,7 +348,7 @@ export const LokasiPage = () => {
                     className="inline-flex items-center gap-2 px-6 py-3.5 rounded-lg bg-primary-container hover:bg-primary-container/80 text-on-primary font-label-lg text-label-lg transition-all"
                   >
                     <Icon name="chat" className="w-5 h-5" />
-                    <span>Chat Concierge WhatsApp</span>
+                    <span>Hubungi Kami</span>
                   </a>
                 </div>
               </div>

@@ -197,14 +197,8 @@ export const PastryPage = () => {
       {/* Pastry Showcase Grid */}
       <section className="max-w-7xl mx-auto px-6 lg:px-12 pt-12 pb-24 w-full" id="pastry-grid">
         <div className="mb-10">
-          <div className="flex items-center gap-2 mb-2">
-            <span className="w-6 h-0.5 bg-primary"></span>
-            <span className="font-label-sm text-label-sm text-primary uppercase tracking-widest font-semibold">
-              Kreasi Dapur Pastry
-            </span>
-          </div>
           <h2 className="font-headline-lg text-headline-lg font-serif text-on-surface">
-            Koleksi Croissant &amp; Viennoiserie
+            Koleksi Pastry
           </h2>
         </div>
 
@@ -238,42 +232,18 @@ export const PastryPage = () => {
                       src={item.image}
                       alt={item.name}
                     />
-                    <span className="absolute top-3 left-3 px-3 py-1 rounded-full bg-secondary text-on-secondary font-label-sm text-label-sm shadow flex items-center gap-1">
-                      <Icon name="local_fire_department" className="w-3.5 h-3.5" /> Fresh from Oven
-                    </span>
-                    {item.tags?.[0] && (
-                      <span className="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-surface/90 text-on-surface font-label-sm text-label-sm">
-                        {item.tags[0]}
-                      </span>
-                    )}
                   </div>
 
-                  <div className="flex items-start justify-between gap-2 mb-2">
-                    <h3
-                      onClick={() => openItemModal(item)}
-                      className="font-headline-sm text-headline-sm text-on-surface font-serif hover:text-primary transition-colors cursor-pointer"
-                    >
-                      {item.name}
-                    </h3>
-                    <span className="font-title-lg text-title-lg text-primary font-semibold whitespace-nowrap">
-                      {formatRupiah(item.price)}
-                    </span>
-                  </div>
+                  <h3
+                    onClick={() => openItemModal(item)}
+                    className="font-headline-md text-2xl font-serif font-bold text-primary hover:text-secondary transition-colors cursor-pointer leading-snug mb-2"
+                  >
+                    {item.name}
+                  </h3>
 
                   <p className="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 mb-4">
                     {item.description}
                   </p>
-
-                  <div className="flex flex-wrap gap-1.5 mb-4">
-                    {(item.notes || '').split(',').slice(0, 2).map((note, idx) => (
-                      <span key={idx} className="px-2 py-0.5 rounded bg-surface-container text-on-surface-variant font-label-sm text-label-sm">
-                        {note.trim()}
-                      </span>
-                    ))}
-                    <span className="px-2 py-0.5 rounded bg-surface-container-high text-tertiary-container font-label-sm text-label-sm">
-                      Normandy Butter
-                    </span>
-                  </div>
                 </div>
 
                 <div className="pt-4 flex items-center justify-between border-t border-surface-container/60">

@@ -3,7 +3,7 @@ import React from 'react';
 import { useModals } from '../../context/ModalContext';
 
 export const MobileNavDrawer = ({ activePage, setActivePage }) => {
-  const { isMobileNavOpen, closeMobileNav, openSearch, openReservationModal } = useModals();
+  const { isMobileNavOpen, closeMobileNav } = useModals();
 
   if (!isMobileNavOpen) return null;
 
@@ -13,6 +13,7 @@ export const MobileNavDrawer = ({ activePage, setActivePage }) => {
     { id: 'food', label: 'Botanical Food', icon: 'restaurant' },
     { id: 'pastry', label: 'Artisan Pastry', icon: 'bakery_dining' },
     { id: 'lokasi', label: 'Lokasi Suaka (5 Cabang)', icon: 'explore' },
+    { id: 'app', label: 'Unduh Aplikasi', icon: 'smartphone' },
   ];
 
   return (
@@ -73,44 +74,11 @@ export const MobileNavDrawer = ({ activePage, setActivePage }) => {
               </button>
             );
           })}
-
-          <div className="pt-6 border-t border-surface-container-high/80 space-y-3">
-            <button
-              onClick={() => {
-                closeMobileNav();
-                openSearch();
-              }}
-              className="w-full flex items-center gap-3 p-3.5 rounded-xl bg-surface-container text-on-surface font-label-md transition-all cursor-pointer"
-            >
-              <Icon name="search" className="w-5 h-5 text-primary" />
-              <span>Cari Menu &amp; Lokasi</span>
-            </button>
-            <button
-              onClick={() => {
-                closeMobileNav();
-                openReservationModal();
-              }}
-              className="w-full flex items-center gap-3 p-3.5 rounded-xl bg-secondary-container/40 text-on-secondary-fixed font-label-md transition-all cursor-pointer"
-            >
-              <Icon name="event_seat" className="w-5 h-5 text-secondary" />
-              <span>Reservasi Meja</span>
-            </button>
-          </div>
         </div>
 
-        <div className="p-6 bg-surface-container-low border-t border-surface-container-high space-y-3">
-          <button
-            onClick={() => {
-              closeMobileNav();
-              openReservationModal();
-            }}
-            className="w-full py-3.5 rounded-xl bg-primary hover:bg-primary-container text-on-primary font-label-lg font-bold flex items-center justify-center gap-2 shadow-sm cursor-pointer"
-          >
-            <Icon name="event" className="w-5 h-5" />
-            <span>Reservasi Meja Suaka</span>
-          </button>
-          <p className="text-center font-body-sm text-[11px] text-on-surface-variant">
-            Jakarta • Tangerang • Bandung • Bali Sanctuary
+        <div className="p-6 bg-surface-container-low border-t border-surface-container-high">
+          <p className="text-center font-body-sm text-[11px] text-on-surface-variant font-medium">
+            Garden Coffee &amp; Eatery • Jakarta, Bandung &amp; Bali
           </p>
         </div>
       </nav>

@@ -1,121 +1,126 @@
 export const GARDEN_CATALOG = [
-  // COFFEE
+  // COFFEE (FORE COFFEE INSPIRED MENU)
+  // === AMERICANO SERIES (3 Menu) ===
   {
     id: 'c1',
     category: 'Coffee',
-    subcategory: 'Single-Origin & Pour-Over',
-    name: 'Java Preanger Honey Geisha',
-    price: 65000,
-    origin: 'Pangalengan, Jawa Barat • 1.650 mdpl',
-    notes: 'Bunga Melati, Madu Hutan, Bergamot, Nectarine',
-    roast: 'Light',
-    tags: ['Single-Origin', 'Microlot', 'Organic'],
-    image: '/images/img_2.jpg',
-    description: 'Biji arabika pilihan dari lereng Gunung Tilu, Pangalengan. Diproses honey anaerobik untuk menghasilkan aroma melati yang lembut dan rasa manis buah persik segar di setiap tegukan.'
+    subcategory: 'Americano',
+    name: 'Classic Americano',
+    price: 21000,
+    origin: 'House Blend Arabika • Fore Heritage',
+    notes: 'Dark Chocolate, Roasted Nut, Clean & Bold',
+    roast: 'Medium-Dark',
+    tags: ['Americano', 'Bold & Clean', 'Sugar Free'],
+    image: '/images/fore_classic_americano.jpg',
+    description: 'Perpaduan double shot espresso arabika pilihan yang menghasilkan rasa dan aroma kopi yang kaya, bold, dan seimbang tanpa gula.'
   },
   {
     id: 'c2',
     category: 'Coffee',
-    subcategory: 'Botanical Cold Brew',
-    name: 'Pistachio Cloud Cold Brew',
-    price: 48000,
-    origin: 'Konsentrat Gayo • Steeping 18 Jam',
-    notes: 'Krim Pistachio Panggang, Dark Cocoa, Rempah Herbal',
+    subcategory: 'Americano',
+    name: 'Iced Manuka Americano',
+    price: 29000,
+    origin: 'Espresso Fore & Madu Murni Manuka New Zealand',
+    notes: 'Madu Manuka Alami, Citrus Zest, Crisp Finish',
     roast: 'Medium',
-    tags: ['House Signature', 'Cold Brew', 'Specialty Cream'],
-    image: '/images/coffee_coldbrew.jpg',
-    description: 'Seduhan dingin konsentrat kopi Gayo selama 18 jam dengan lapisan busa krim pistachio lembut buatan tangan yang gurih, manis, dan sejuk menyegarkan.'
+    tags: ['Americano', 'Manuka Honey', 'Best Seller'],
+    image: '/images/fore_manuka_americano.jpg',
+    description: 'Sensasi seduhan americano dingin dengan rasa manis alami madu Manuka asli New Zealand yang lembut dan kaya antioksidan.'
   },
   {
     id: 'c3',
     category: 'Coffee',
-    subcategory: 'Single-Origin & Pour-Over',
-    name: 'Aceh Gayo Washed Reserve',
-    price: 45000,
-    origin: 'Takengon, Aceh Tengah • 1.500 mdpl',
-    notes: 'Apel Hijau, Serai, Teh Hitam, Keasaman Segar',
-    roast: 'Light',
-    tags: ['Single-Origin', 'Washed', 'Direct Trade'],
-    image: '/images/coffee_pourover.jpg',
-    description: 'Kopi arabika klasik dataran tinggi Gayo yang diproses full-washed bersih. Menghadirkan karakter seduhan yang ringan, segar seperti apel hijau, dan aroma teh hitam alami.'
+    subcategory: 'Americano',
+    name: 'Triple Peach Americano',
+    price: 29000,
+    origin: 'Espresso Infusi Tiga Varietas Buah Persik Segar',
+    notes: 'Juicy Peach, Bunga Elderflower, Refreshing Tang',
+    roast: 'Light-Medium',
+    tags: ['Americano', 'Fruity Infused', 'Summer Fresh'],
+    image: '/images/fore_triple_peach_americano.jpg',
+    description: 'Perpaduan espresso dengan tiga jenis buah persik pilihan dan sentuhan aroma floral elderflower yang segar menyegarkan.'
   },
+
+  // === COFFEE CLASSIC (3 Menu) ===
   {
     id: 'c4',
     category: 'Coffee',
-    subcategory: 'Espresso Specialties',
-    name: 'Smoked Cinnamon Cortado',
-    price: 42000,
-    origin: 'House Blend (Toraja & Kintamani)',
-    notes: 'Kayu Manis Bakar, Kacang Walnut, Crema Tebal',
-    roast: 'Dark',
-    tags: ['Espresso Bar', 'Rempah Alami', 'Velvety'],
-    image: '/images/coffee_cortado.jpg',
-    description: 'Double ristretto dengan rasio seimbang susu steamed lembut, disajikan dengan batang kayu manis Ceylon yang dipanggang langsung di atas cangkir tanah liat.'
+    subcategory: 'Coffee',
+    name: 'Café Latte',
+    price: 29000,
+    origin: 'Double Shot Espresso & Susu Segar Pilihan',
+    notes: 'Creamy Vanilla, Sweet Caramel, Smooth Milk',
+    roast: 'Medium',
+    tags: ['Coffee', 'Creamy', 'Barista Choice'],
+    image: '/images/fore_cafe_latte.jpg',
+    description: 'Double shot espresso dengan susu segar berkualitas dan microfoam halus yang memberikan sensasi ngopi lembut.'
   },
   {
     id: 'c5',
     category: 'Coffee',
-    subcategory: 'Espresso Specialties',
-    name: 'Lavender Blossom Flat White',
-    price: 46000,
-    origin: 'House Botanical Blend',
-    notes: 'Bunga Lavender, Hazelnut Panggang, Susu Oat Lembut',
-    roast: 'Medium',
-    tags: ['Floral', 'Specialty Milk', 'Favorit Tamu'],
-    image: '/images/coffee_latte.jpg',
-    description: 'Paduan espresso house blend dengan tekstur susu oat lembut yang diberi sentuhan infusi bunga lavender alami untuk rasa manis floral yang menenangkan.'
+    subcategory: 'Coffee',
+    name: 'Cappuccino',
+    price: 29000,
+    origin: 'Espresso Intenso & Busa Susu Tebal Beludru',
+    notes: 'Bold Espresso, Velvety Foam, Cocoa Dust Finish',
+    roast: 'Medium-Dark',
+    tags: ['Coffee', 'Thick Foam', 'Classic Favorite'],
+    image: '/images/fore_cappuccino.jpg',
+    description: 'Ekstraksi espresso dengan susu segar hangat, diakhiri taburan bubuk cokelat aromatik.'
   },
   {
     id: 'c6',
     category: 'Coffee',
-    subcategory: 'Botanical Cold Brew',
-    name: 'Cascara Nitro Cold Brew',
-    price: 52000,
-    origin: 'Kulit Kopi Organik Gayo',
-    notes: 'Kembang Sepatu, Cranberry Kering, Madu Liar',
+    subcategory: 'Coffee',
+    name: 'Caramel Praline Macchiato',
+    price: 33000,
+    origin: 'Espresso Layered, Saus Praline & Karamel Panggang',
+    notes: 'Roasted Praline, Buttery Caramel, Silky Cream',
     roast: 'Medium',
-    tags: ['Nitro Cold Brew', 'Zero Waste', 'Kaya Antioksidan'],
-    image: '/images/coffee_nitro.jpg',
-    description: 'Seduhan kulit ceri kopi (cascara) organik dengan infusi nitrogen dingin menghasilkan tekstur busa selembut sutra dengan rasa asam manis alami seperti teh buah.'
+    tags: ['Coffee', 'Sweet & Nutty', 'Caramel Indulgence'],
+    image: '/images/fore_caramel_praline_macchiato.jpg',
+    description: 'Latte dengan saus Praline dan karamel dengan rasa dan aroma manis.'
   },
+
+  // === FORE SIGNATURE (3 Menu) ===
   {
     id: 'c7',
     category: 'Coffee',
-    subcategory: 'Single-Origin & Pour-Over',
-    name: 'Flores Bajawa Honey Anaerobic',
-    price: 58000,
-    origin: 'Ngada, Flores • 1.550 mdpl',
-    notes: 'Cokelat Susu, Karamel Jahe, Aprikot, Gula Aren',
+    subcategory: 'Fore Signature',
+    name: 'Butterscotch Sea Salt Latte',
+    price: 31000,
+    origin: 'House Blend Fore & Racikan Kolaborasi Ikonik',
+    notes: 'Rich Butterscotch, Savory Sea Salt Cream, Toffee Crunch',
     roast: 'Medium',
-    tags: ['Single-Origin', 'Anaerobic Honey', 'Direct Trade'],
-    image: '/images/coffee_pourover.jpg',
-    description: 'Biji kopi arabika varietas Kartika dari lereng vulkanik Inerie, Bajawa. Fermentasi anaerobik 72 jam menghasilkan rasa manis karamel gurih dengan sentuhan asam aprikot yang seimbang.'
+    tags: ['Fore Signature', 'All-Time Best Seller', 'Must Try'],
+    image: '/images/fore_butterscotch_sea_salt_latte.jpg',
+    description: 'Perpaduan butterscotch dan espresso house blend dengan topping cream sea salt yang lembut di atasnya.'
   },
   {
     id: 'c8',
     category: 'Coffee',
-    subcategory: 'Botanical Cold Brew',
-    name: 'Iced Pandan Coconut Cold Foam',
-    price: 49000,
-    origin: 'Konsentrat Kintamani & Sari Pandan Suji',
-    notes: 'Daun Pandan Segar, Kelapa Muda, Brown Sugar, Espresso Lembut',
-    roast: 'Light',
-    tags: ['Botanical Signature', 'Cold Brew', 'Artisan Foam'],
-    image: '/images/coffee_coldbrew.jpg',
-    description: 'Paduan konsentrat seduh dingin dengan ekstrak daun pandan wangi alami kebun suaka, ditutup dengan lapisan busa krim kelapa gurih lembut yang menyegarkan.'
+    subcategory: 'Fore Signature',
+    name: 'Iced Aren Latte',
+    price: 29000,
+    origin: 'Espresso Arabika & Gula Aren Asli Petani Nusantara',
+    notes: 'Gula Aren Murni, Toasted Smokey Coconut, Smooth Cream',
+    roast: 'Medium-Dark',
+    tags: ['Fore Signature', 'Legendary Blend', 'Authentic Local'],
+    image: '/images/fore_aren_latte.jpg',
+    description: 'Rasa alami gula aren berpadu sempurna dengan espresso premium. Menu terlaris Fore Coffee.'
   },
   {
     id: 'c9',
     category: 'Coffee',
-    subcategory: 'Espresso Specialties',
-    name: 'Toraja Sapan Double Ristretto',
-    price: 44000,
-    origin: 'Sapan, Toraja Utara • 1.700 mdpl',
-    notes: 'Cokelat Hitam 80%, Herbal Rempah, Kayu Manis, Body Penuh',
-    roast: 'Dark',
-    tags: ['Single-Origin', 'High Altitude', 'Bold Body'],
-    image: '/images/coffee_cortado.jpg',
-    description: 'Ekstraksi ganda ristretto dari biji legendaris Sapan Toraja Utara. Menghadirkan body yang pekat, crema keemasan tebal, dan aroma cokelat hitam pekat dengan rempah alami.'
+    subcategory: 'Fore Signature',
+    name: 'Iced Buttercream Latte',
+    price: 31000,
+    origin: 'Caramel Latte Base & Signature Buttercream Foam',
+    notes: 'Sweet Buttercream, Buttery Caramel, Velvety Texture',
+    roast: 'Medium',
+    tags: ['Fore Signature', 'Sweet & Velvety', 'Signature Cream'],
+    image: '/images/fore_buttercream_latte.jpg',
+    description: 'Nikmatnya Buttercream Coffee sebagai topping kopi susu karamel.'
   },
 
   // FOOD
@@ -128,7 +133,7 @@ export const GARDEN_CATALOG = [
     origin: 'Jamur Dataran Tinggi & Roti Panggang Dapur',
     notes: 'Jamur Portobello, Emulsi Truffle Hitam, Keju Gruyère',
     tags: ['Oven Tungku', 'Vegetarian', 'Best Seller'],
-    image: '/images/img_8.jpg',
+    image: '/images/food_brioche_melt.jpg',
     description: 'Roti brioche mentega panggang bertabur keju Gruyère leleh, tumisan jamur portobello gurih, dan aroma truffle hitam yang memikat.'
   },
   {
@@ -262,7 +267,7 @@ export const GARDEN_CATALOG = [
     origin: 'Croissant Panggang Ganda',
     notes: 'Krim Frangipane Almond, Irisan Almond Sangrai, Gula Halus',
     tags: ['Panggang Dua Kali', 'Kacang Gurih', 'Menu Sarapan'],
-    image: '/images/img_15.jpg',
+    image: '/images/pastry_almond_croissant.jpg',
     description: 'Croissant ragi alami yang dipanggang dua kali, diresapi sirup madu dan diisi limpahan krim frangipane almond panggang yang harum dan renyah.'
   },
   {
@@ -274,7 +279,7 @@ export const GARDEN_CATALOG = [
     origin: 'Crust Renyah Pâte Sablée',
     notes: 'Curd Lemon Asam Segar, Jeli Elderflower, Puncak Meringue',
     tags: ['Asam Segar', 'Krim Buah', 'Teman Minum Kopi'],
-    image: '/images/img_16.jpg',
+    image: '/images/pastry_lemon_tart.jpg',
     description: 'Tart mentega renyah berisi krim lemon asam segar, dilapisi jeli bunga elderflower lembut dan puncak meringue manis yang dibakar tipis.'
   },
   {
@@ -286,7 +291,7 @@ export const GARDEN_CATALOG = [
     origin: 'Danish Gurih Berlapis',
     notes: 'Daging Asap Pilihan, Keju Emmental Gurih, Biji Mustard',
     tags: ['Pastry Gurih', 'Daging Asap', 'Hangat Oven'],
-    image: '/images/img_8.jpg',
+    image: '/images/pastry_smoked_beef_danish.jpg',
     description: 'Pastry lapis renyah dengan isian daging sapi asap gurih, keju Swiss Emmental leleh, dan sentuhan mustard biji yang kaya rasa.'
   },
   {
@@ -322,7 +327,7 @@ export const GARDEN_CATALOG = [
     origin: 'Ragi Alami Sourdough & Kapulaga Hijau',
     notes: 'Kapulaga Sangrai, Parutan Kulit Jeruk Manis, Kerak Gula Karamel',
     tags: ['Ragi Alami', 'Aroma Rempah', 'Tekstur Empuk'],
-    image: '/images/img_15.jpg',
+    image: '/images/pastry_morning_bun.jpg',
     description: 'Roti gulung sourdough fermentasi lambat yang dipanggang dengan mentega beraroma kapulaga hijau sangrai dan sentuhan zest jeruk segar dengan lapisan gula kristal renyah.'
   },
   {
@@ -334,7 +339,7 @@ export const GARDEN_CATALOG = [
     origin: 'Pâte Sablée Almond & Raspberry Liar',
     notes: 'Krim Frangipane Pistachio, Kolak Raspberry Asam, Pistachio Panggang',
     tags: ['Tartlet Manis', 'Buah Beri Segar', 'Kacang Gurih'],
-    image: '/images/img_16.jpg',
+    image: '/images/pastry_pistachio_raspberry_tart.jpg',
     description: 'Kulit tart almond renyah yang diisi krim frangipane pistachio lembut, selai buah raspberry liar yang segar, dan taburan kacang pistachio cincang renyah.'
   }
 ];

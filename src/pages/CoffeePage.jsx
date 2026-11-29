@@ -196,14 +196,8 @@ export const CoffeePage = () => {
       {/* Main Catalog Grid */}
       <section id="coffee-menu-grid" className="max-w-7xl mx-auto px-6 lg:px-12 pt-12 pb-24 w-full">
         <div className="mb-10">
-          <div className="flex items-center gap-2 mb-2">
-            <span className="w-6 h-0.5 bg-primary"></span>
-            <span className="font-label-sm text-label-sm text-primary uppercase tracking-widest font-semibold">
-              Tasting &amp; Craft Menu
-            </span>
-          </div>
           <h2 className="font-headline-lg text-headline-lg font-serif text-on-surface">
-            Curated Conservatory Offerings
+            Koleksi Kopi
           </h2>
         </div>
 
@@ -224,37 +218,18 @@ export const CoffeePage = () => {
                     alt={coffee.name}
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                   />
-                  <div className="absolute top-3 left-3 flex flex-wrap gap-1.5">
-                    <span className="px-2.5 py-1 rounded-full bg-primary/90 text-on-primary font-label-sm text-[11px] font-bold uppercase tracking-wider backdrop-blur-xs">
-                      {coffee.subcategory}
-                    </span>
-                    {coffee.roast && (
-                      <span className="px-2.5 py-1 rounded-full bg-surface/90 text-primary font-label-sm text-[11px] font-bold backdrop-blur-xs">
-                        {coffee.roast} Roast
-                      </span>
-                    )}
-                  </div>
                 </div>
 
                 <div className="p-6 space-y-3">
-                  <span className="font-label-sm text-[11px] text-secondary font-bold uppercase tracking-wider block">
-                    {coffee.origin}
-                  </span>
                   <h3
                     onClick={() => openItemModal(coffee)}
-                    className="font-headline-sm text-headline-sm font-serif text-primary hover:text-secondary transition-colors cursor-pointer"
+                    className="font-headline-md text-2xl font-serif font-bold text-primary hover:text-secondary transition-colors cursor-pointer leading-snug"
                   >
                     {coffee.name}
                   </h3>
                   <p className="font-body-sm text-body-sm text-on-surface-variant leading-relaxed line-clamp-2">
                     {coffee.description}
                   </p>
-                  {coffee.notes && (
-                    <div className="p-2.5 rounded-xl bg-surface-container/80 border border-surface-container-high text-xs text-on-surface-variant flex items-center gap-1.5">
-                      <Icon name="spa" className="w-4 h-4 text-secondary" />
-                      <span className="truncate"><strong>Notes:</strong> {coffee.notes}</span>
-                    </div>
-                  )}
                 </div>
               </div>
 

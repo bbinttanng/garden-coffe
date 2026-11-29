@@ -98,7 +98,7 @@ export const Footer = ({ setActivePage }) => {
             <h4 className="font-title-md text-title-md text-on-surface font-semibold mb-4">Layanan</h4>
             <ul className="space-y-3 font-body-sm text-body-sm text-on-surface-variant">
               <li>
-                <button onClick={() => openReservationModal()} className="hover:text-primary transition-colors cursor-pointer text-left">
+                <button onClick={() => setActivePage('app')} className="hover:text-primary transition-colors cursor-pointer text-left">
                   Reservasi Meja
                 </button>
               </li>

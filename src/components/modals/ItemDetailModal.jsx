@@ -1,23 +1,15 @@
 import React from 'react';
 import { Icon } from '../ui/Icon';
 import { useModals } from '../../context/ModalContext';
+import { useCart } from '../../context/CartContext';
 
-export const ItemDetailModal = () => {
-  const { isDetailOpen, selectedItem, closeItemModal, openReservationModal } = useModals();
+export const ItemDetailModal = ({ setActivePage }) => {
+  const { isDetailOpen, selectedItem, closeItemModal, showToast } = useModals();
+  const { addToCart } = useCart();
 
   if (!isDetailOpen || !selectedItem) return null;
 
   const formatRupiah = (val) => 'Rp ' + Number(val).toLocaleString('id-ID');
-
-  const getPreparationNote = () => {
-    if (selectedItem.category === 'Coffee') {
-      return 'Diseduh segar dari biji pilihan sangrai terkontrol. Anda dapat menyesuaikan preferensi suhu (dingin/hangat) dan level kemanisan saat dilayani di meja suaka.';
-    }
-    if (selectedItem.category === 'Food') {
-      return 'Diracik dari hasil panen bumi segar petani binaan lokal Jawa Barat & Bali, dimasak menggunakan tungku api alami saat Anda memesan di lokasi.';
-    }
-    return 'Dipanggang segar setiap fajar dengan teknik fermentasi lambat 48 jam dan mentega murni Prancis 84% fat demi kerenyahan lapisan sempurna.';
-  };
 
   return (
     <div className="fixed inset-0 z-50 bg-on-surface/50 backdrop-blur-md flex items-center justify-center p-4">
@@ -33,16 +25,6 @@ export const ItemDetailModal = () => {
               alt={selectedItem.name}
               className="w-full h-full object-cover"
             />
-            <div className="absolute top-3 left-3 flex flex-wrap gap-1.5">
-              <span className="px-2.5 py-1 rounded-full bg-primary/90 text-on-primary text-[11px] font-bold tracking-wider uppercase backdrop-blur-xs">
-                {selectedItem.category}
-              </span>
-              {selectedItem.roast && (
-                <span className="px-2.5 py-1 rounded-full bg-surface/90 text-primary text-[11px] font-bold backdrop-blur-xs">
-                  {selectedItem.roast} Roast
-                </span>
-              )}
-            </div>
           </div>
 
           {/* Right Config */}
@@ -73,22 +55,6 @@ export const ItemDetailModal = () => {
               <p className="font-body-sm text-body-sm text-on-surface-variant mt-3 leading-relaxed">
                 {selectedItem.description}
               </p>
-
-              {selectedItem.notes && (
-                <div className="mt-3.5 p-3 rounded-xl bg-surface-container/70 border border-surface-container-high flex items-start gap-2.5">
-                  <Icon name="spa" className="w-4 h-4 text-secondary mt-0.5 shrink-0" />
-                  <span className="font-body-sm text-[12px] text-on-surface-variant">
-                    <strong className="text-on-surface">Karakter Rasa / Pairing:</strong> {selectedItem.notes}
-                  </span>
-                </div>
-              )}
-
-              <div className="mt-3 p-3 rounded-xl bg-surface-container-low border border-surface-container-high/60 flex items-start gap-2.5">
-                <Icon name="info" className="w-4 h-4 text-primary mt-0.5 shrink-0" />
-                <p className="text-[11.5px] text-on-surface-variant/90 leading-relaxed">
-                  {getPreparationNote()}
-                </p>
-              </div>
             </div>
 
             {/* Bottom Modal Actions */}
@@ -104,12 +70,16 @@ export const ItemDetailModal = () => {
                 type="button"
                 onClick={() => {
                   closeItemModal();
-                  openReservationModal();
+                  if (setActivePage) {
+                    setActivePage('app');
+                  } else {
+                    window.location.hash = 'app';
+                  }
                 }}
                 className="flex-1 py-3 rounded-xl bg-primary hover:bg-primary-container text-on-primary font-label-md font-bold text-xs shadow-sm hover:shadow-md transition-all flex items-center justify-center gap-2 cursor-pointer"
               >
-                <Icon name="event" className="w-4 h-4 text-primary-fixed" />
-                <span>Reservasi Meja Suaka</span>
+                <Icon name="shopping_bag" className="w-4 h-4 text-primary-fixed" />
+                <span>Pesan Sekarang</span>
               </button>
             </div>
           </div>

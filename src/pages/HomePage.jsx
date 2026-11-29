@@ -1,9 +1,7 @@
 import React from 'react';
 import { Icon } from '../components/ui/Icon';
-import { useModals } from '../context/ModalContext';
 
 export const HomePage = ({ setActivePage }) => {
-  const { openReservationModal } = useModals();
 
   return (
     <div className="flex flex-col w-full">
@@ -32,15 +30,6 @@ export const HomePage = ({ setActivePage }) => {
               >
                 <span>Kunjungi Cabang Terdekat</span>
                 <Icon name="arrow_forward" className="w-4 h-4" />
-              </button>
-
-              <button
-                type="button"
-                onClick={() => openReservationModal()}
-                className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-surface-container hover:bg-surface-container-high text-primary font-label-lg text-label-lg transition-all cursor-pointer group"
-              >
-                <Icon name="event" className="w-4 h-4 text-secondary group-hover:text-primary transition-colors" />
-                <span>Reservasi Meja</span>
               </button>
             </div>
 
@@ -76,12 +65,9 @@ export const HomePage = ({ setActivePage }) => {
               />
               <div className="absolute inset-0 bg-gradient-to-t from-primary/60 via-transparent to-transparent pointer-events-none" />
               <div className="absolute bottom-5 left-5 right-5 text-on-primary">
-                <span className="text-[11px] font-bold uppercase tracking-widest text-primary-fixed block mb-1">
+                <span className="text-[11px] font-bold uppercase tracking-widest text-primary-fixed block">
                   Cabang Senopati, Jakarta
                 </span>
-                <p className="text-xs text-on-primary/90 font-medium">
-                  Rindang pepohonan tropis dan pencahayaan matahari alami sepanjang hari.
-                </p>
               </div>
             </div>
           </div>
@@ -177,9 +163,9 @@ export const HomePage = ({ setActivePage }) => {
             {/* Background Image with Cinematic Gradient */}
             <div className="absolute inset-0 overflow-hidden">
               <img
-                alt="Specialty Coffee Roastery"
+                alt="Specialty Coffee - Butterscotch Sea Salt Latte"
                 className="w-full h-full object-cover botanical-img group-hover:scale-108 transition-transform duration-700 ease-out"
-                src="/images/img_2.jpg"
+                src="/images/fore_butterscotch_sea_salt_latte.jpg"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-primary/95 via-primary/50 to-transparent pointer-events-none" />
             </div>
@@ -206,9 +192,9 @@ export const HomePage = ({ setActivePage }) => {
             {/* Background Image with Cinematic Gradient */}
             <div className="absolute inset-0 overflow-hidden">
               <img
-                alt="Botanical Food Plates"
+                alt="Botanical Food - Beef Ragu Pappardelle"
                 className="w-full h-full object-cover botanical-img group-hover:scale-108 transition-transform duration-700 ease-out"
-                src="/images/img_8.jpg"
+                src="/images/food_pappardelle.jpg"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-primary/95 via-primary/50 to-transparent pointer-events-none" />
             </div>
@@ -266,7 +252,7 @@ export const HomePage = ({ setActivePage }) => {
               </div>
               <h2 className="font-headline-lg text-headline-lg font-serif leading-tight">
                 Memberikan pengalaman terbaik, <br />
-                <span className="italic text-primary-fixed">Kepada setiap pe.</span>
+                <span className="italic text-primary-fixed">Kepada setiap pelanggan</span>
               </h2>
               <p className="font-body-lg text-body-lg text-on-primary/80 leading-relaxed">
                 Kami berkomitmen memberikan pengalaman terbaik bagi setiap pelanggan melalui sajian kopi berkualitas, suasana yang nyaman dan asri, serta pelayanan yang ramah. Kami ingin setiap kunjungan menjadi momen yang menyenangkan, tempat Anda bisa bersantai, bekerja, atau menghabiskan waktu bersama orang orang terdekat.

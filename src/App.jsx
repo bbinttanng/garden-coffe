@@ -12,12 +12,13 @@ import { CoffeePage } from './pages/CoffeePage';
 import { FoodPage } from './pages/FoodPage';
 import { PastryPage } from './pages/PastryPage';
 import { LokasiPage } from './pages/LokasiPage';
+import { OrderAppPage } from './pages/OrderAppPage';
 
 export function App() {
-  // Sync state with URL hash (e.g. #coffee, #food, #pastry, #lokasi, #home)
+  // Sync state with URL hash (e.g. #coffee, #food, #pastry, #lokasi, #app, #home)
   const getInitialPage = () => {
     const hash = window.location.hash.replace('#', '').toLowerCase();
-    if (['home', 'coffee', 'food', 'pastry', 'lokasi'].includes(hash)) {
+    if (['home', 'coffee', 'food', 'pastry', 'lokasi', 'app'].includes(hash)) {
       return hash;
     }
     return 'home';
@@ -31,10 +32,13 @@ export function App() {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
+  // Keep active page and browser address bar hash in sync
   useEffect(() => {
     const handleHashChange = () => {
-      const page = getInitialPage();
-      setActivePageState(page);
+      const page = window.location.hash.replace('#', '').toLowerCase();
+      if (['home', 'coffee', 'food', 'pastry', 'lokasi', 'app'].includes(page)) {
+        setActivePageState(page);
+      }
     };
 
     window.addEventListener('hashchange', handleHashChange);
@@ -46,22 +50,22 @@ export function App() {
       {/* Sticky Header with Navigation & Cart Actions */}
       <Header activePage={activePage} setActivePage={setActivePage} />
 
-      {/* Main View Container */}
-      <main className="w-full pt-28 bg-background flex-1 flex flex-col">
+      {/* Main View Container with top padding to clear fixed header */}
+      <main className="w-full pt-28 sm:pt-32 bg-background flex-1 flex flex-col">
         {activePage === 'home' && <HomePage setActivePage={setActivePage} />}
         {activePage === 'coffee' && <CoffeePage setActivePage={setActivePage} />}
         {activePage === 'food' && <FoodPage setActivePage={setActivePage} />}
         {activePage === 'pastry' && <PastryPage setActivePage={setActivePage} />}
         {activePage === 'lokasi' && <LokasiPage setActivePage={setActivePage} />}
+        {activePage === 'app' && <OrderAppPage setActivePage={setActivePage} />}
       </main>
 
       {/* Global Sanctuary Footer */}
       <Footer setActivePage={setActivePage} />
 
-
       {/* Global Utility Modals */}
       <SearchModal setActivePage={setActivePage} />
-      <ItemDetailModal />
+      <ItemDetailModal setActivePage={setActivePage} />
       <TableReservationModal />
       <MobileNavDrawer activePage={activePage} setActivePage={setActivePage} />
 

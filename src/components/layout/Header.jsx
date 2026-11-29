@@ -3,14 +3,15 @@ import { useModals } from '../../context/ModalContext';
 import { Icon } from '../ui/Icon';
 
 export const Header = ({ activePage, setActivePage }) => {
-  const { openSearch, openMobileNav, openReservationModal } = useModals();
+  const { openMobileNav } = useModals();
 
   const navLinks = [
     { id: 'home', label: 'Beranda' },
     { id: 'coffee', label: 'Kopi' },
     { id: 'food', label: 'Makanan' },
     { id: 'pastry', label: 'Pastry' },
-    { id: 'lokasi', label: 'Lokasi Kami' }
+    { id: 'lokasi', label: 'Lokasi Kami' },
+    { id: 'app', label: 'Aplikasi' }
   ];
 
   return (
@@ -19,7 +20,7 @@ export const Header = ({ activePage, setActivePage }) => {
       <div className="bg-primary-container text-on-primary font-label-sm text-label-sm py-2 px-6">
         <div className="max-w-7xl mx-auto flex items-center justify-between text-on-primary/90 font-label-sm tracking-wider uppercase text-[11px]">
           <span className="truncate">
-            Panen Pilihan Musim Ini: Nikmati Single-Origin Java Honey Geisha &amp; Aneka Pastry Segar Tiap Pagi
+            Ketenangan Dan Kedamaian Dengan Menyatu Bersama Alam
           </span>
           <div className="flex items-center gap-6 hidden sm:flex shrink-0">
             <span className="flex items-center gap-1.5">
@@ -73,26 +74,6 @@ export const Header = ({ activePage, setActivePage }) => {
 
         {/* Right Actions */}
         <div className="flex items-center gap-3 sm:gap-4">
-          {/* Quick Search */}
-          <button
-            type="button"
-            onClick={openSearch}
-            className="w-10 h-10 rounded-full bg-surface-container hover:bg-surface-container-highest text-on-surface-variant hover:text-primary transition-all flex items-center justify-center cursor-pointer"
-            title="Cari Menu &amp; Lokasi (Ctrl+K)"
-          >
-            <Icon name="search" className="w-5 h-5" />
-          </button>
-
-          {/* Reservation CTA Button */}
-          <button
-            type="button"
-            onClick={() => openReservationModal()}
-            className="hidden sm:inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl bg-primary hover:bg-primary-container text-on-primary font-label-lg text-label-lg shadow-sm transition-all cursor-pointer group"
-          >
-            <Icon name="event" className="w-4 h-4 text-primary-fixed group-hover:scale-110 transition-transform" />
-            <span>Reservasi Meja</span>
-          </button>
-
           {/* Mobile Hamburger */}
           <button
             type="button"
@@ -107,3 +88,5 @@ export const Header = ({ activePage, setActivePage }) => {
     </header>
   );
 };
+
+export default Header;

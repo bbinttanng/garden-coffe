@@ -190,14 +190,8 @@ export const FoodPage = () => {
       {/* Culinary Menu Grid */}
       <section id="food-menu-grid" className="max-w-7xl mx-auto px-6 lg:px-12 pt-12 pb-24 w-full">
         <div className="mb-10">
-          <div className="flex items-center gap-2 mb-2">
-            <span className="w-6 h-0.5 bg-primary"></span>
-            <span className="font-label-sm text-label-sm text-primary uppercase tracking-widest font-semibold">
-              Dapur Botani &amp; Hasil Bumi
-            </span>
-          </div>
           <h2 className="font-headline-lg text-headline-lg font-serif text-on-surface">
-            Sajian Dapur &amp; Panen Segar
+            Koleksi Menu
           </h2>
         </div>
 
@@ -217,30 +211,18 @@ export const FoodPage = () => {
                     alt={food.name}
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                   />
-                  <span className="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-primary/90 text-on-primary font-label-sm text-[11px] font-bold uppercase tracking-wider backdrop-blur-xs">
-                    {food.subcategory}
-                  </span>
                 </div>
 
                 <div className="p-6 space-y-3">
-                  <span className="font-label-sm text-[11px] text-secondary font-bold uppercase tracking-wider block">
-                    {food.origin}
-                  </span>
                   <h3
                     onClick={() => openItemModal(food)}
-                    className="font-headline-sm text-headline-sm font-serif text-primary hover:text-secondary transition-colors cursor-pointer"
+                    className="font-headline-md text-2xl font-serif font-bold text-primary hover:text-secondary transition-colors cursor-pointer leading-snug"
                   >
                     {food.name}
                   </h3>
                   <p className="font-body-sm text-body-sm text-on-surface-variant leading-relaxed line-clamp-2">
                     {food.description}
                   </p>
-                  {food.notes && (
-                    <div className="p-2.5 rounded-xl bg-surface-container/80 border border-surface-container-high text-xs text-on-surface-variant flex items-center gap-1.5">
-                      <Icon name="nature" className="w-4 h-4 text-secondary" />
-                      <span className="truncate"><strong>Ingredients:</strong> {food.notes}</span>
-                    </div>
-                  )}
                 </div>
               </div>
 
