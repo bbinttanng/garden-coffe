@@ -245,7 +245,7 @@ export const LokasiPage = ({ setActivePage }) => {
               <div className="flex items-center justify-between mb-3 px-2">
                 <div className="flex items-center gap-2">
                   <Icon name="map" className="w-5 h-5 text-primary" />
-                  <span className="font-title-md text-title-md text-primary font-bold">Sanctuary Map Navigator</span>
+                  <span className="font-title-md text-title-md text-primary font-bold">Petunjuk arah</span>
                 </div>
                 <span className="font-label-sm text-label-sm text-on-surface-variant bg-surface-container px-2.5 py-1 rounded-full truncate max-w-[200px]">
                   Fokus: {activeStore?.name?.split(' ')[0] || 'Sanctuary'}
